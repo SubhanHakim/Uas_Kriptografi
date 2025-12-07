@@ -1,0 +1,21 @@
+{
+    "name":  "aes_rsa",
+    "version":  "1.0.0",
+    "description":  "",
+    "main":  "index.js",
+    "scripts":  {
+        "test":  "echo \"Error: no test specified\" \u0026\u0026 exit 1",
+        "hybrid:test": "node --loader ts-node/esm testHybrid.ts"
+    },
+    "keywords":  [
+
+                 ],
+    "author":  "",
+    "license":  "ISC",
+    "type":  "module",
+    "dependencies":  {
+                         "@types/node":  "^24.10.1",
+                         "ts-node":  "^10.9.2",
+                         "typescript":  "^5.9.3"
+                     }
+}

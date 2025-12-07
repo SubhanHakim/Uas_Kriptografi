@@ -1,0 +1,110 @@
+[
+  {
+    "scenario": "login",
+    "method": "aes",
+    "iterations": 1000,
+    "totalMs": 26.602300000000024,
+    "avgMs": 0.026602300000000023,
+    "minMs": 0.0132,
+    "p50Ms": 0.0159,
+    "p95Ms": 0.0279,
+    "maxMs": 5.7818,
+    "opsPerSec": 37590.734635726956
+  },
+  {
+    "scenario": "login",
+    "method": "rsa",
+    "iterations": 1000,
+    "totalMs": 1515.7427,
+    "avgMs": 1.5157427,
+    "minMs": 1.2784,
+    "p50Ms": 1.4963,
+    "p95Ms": 1.7471,
+    "maxMs": 6.8238,
+    "opsPerSec": 659.7425803205253
+  },
+  {
+    "scenario": "login",
+    "method": "hybrid",
+    "iterations": 1000,
+    "totalMs": 1566.7901999999992,
+    "avgMs": 1.5667901999999991,
+    "minMs": 1.3097,
+    "p50Ms": 1.5251,
+    "p95Ms": 1.8493,
+    "maxMs": 2.5038,
+    "opsPerSec": 638.2475458424494
+  },
+  {
+    "scenario": "transfer",
+    "method": "aes",
+    "iterations": 1000,
+    "totalMs": 12.787300000000066,
+    "avgMs": 0.012787300000000066,
+    "minMs": 0.0101,
+    "p50Ms": 0.0108,
+    "p95Ms": 0.0154,
+    "maxMs": 0.4816,
+    "opsPerSec": 78202.59163388635
+  },
+  {
+    "scenario": "transfer",
+    "method": "rsa",
+    "iterations": 1000,
+    "totalMs": 1505.636100000001,
+    "avgMs": 1.5056361000000011,
+    "minMs": 1.3006,
+    "p50Ms": 1.487,
+    "p95Ms": 1.7619,
+    "maxMs": 2.2231,
+    "opsPerSec": 664.1711101374358
+  },
+  {
+    "scenario": "transfer",
+    "method": "hybrid",
+    "iterations": 1000,
+    "totalMs": 1516.9215000000013,
+    "avgMs": 1.5169215000000014,
+    "minMs": 1.2961,
+    "p50Ms": 1.4957,
+    "p95Ms": 1.721,
+    "maxMs": 5.3937,
+    "opsPerSec": 659.229894229859
+  },
+  {
+    "scenario": "statement",
+    "method": "aes",
+    "iterations": 1000,
+    "totalMs": 44.51080000000002,
+    "avgMs": 0.04451080000000002,
+    "minMs": 0.0197,
+    "p50Ms": 0.0321,
+    "p95Ms": 0.0817,
+    "maxMs": 0.706,
+    "opsPerSec": 22466.45757883479
+  },
+  {
+    "scenario": "statement",
+    "method": "rsa",
+    "iterations": 1000,
+    "totalMs": 1987.7382999999995,
+    "avgMs": 1.9877382999999995,
+    "minMs": 1.3021,
+    "p50Ms": 2.1135,
+    "p95Ms": 2.3224,
+    "maxMs": 2.6778,
+    "opsPerSec": 503.084334592738
+  },
+  {
+    "scenario": "statement",
+    "method": "hybrid",
+    "iterations": 1000,
+    "totalMs": 2229.698300000002,
+    "avgMs": 2.2296983000000017,
+    "minMs": 1.3817,
+    "p50Ms": 2.2108,
+    "p95Ms": 2.5465,
+    "maxMs": 2.7993,
+    "opsPerSec": 448.4911703076597
+  }
+]
